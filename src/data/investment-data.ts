@@ -164,6 +164,32 @@ export const stageDefinitions: StageDefinition[] = [
 
 export const crops: CropInvestment[] = [
   {
+    id: 'pepper',
+    name: 'Pepper',
+    totalInvestors: 314,
+    investorsPaid: 89,
+    stageProgress: { subscription: 100, cultivation: 100, harvest: 30, sale: 60 },
+    phase: {
+      thankYou:
+        'Thank you for investing in pepper with Agrolocale. Your full revenue has been remitted — we truly appreciate your trust.',
+      image: '/farm-produce/pepper/pepper.jpg',
+      imageAlt: 'Freshly harvested pepper',
+    },
+  },
+  {
+    id: 'tomato',
+    name: 'Tomato',
+    totalInvestors: 237,
+    investorsPaid: 91,
+    stageProgress: { subscription: 100, cultivation: 100, harvest: 60, sale: 75 },
+    phase: {
+      thankYou:
+        'Thank you for investing in tomatoes with Agrolocale. Your full revenue has been remitted — we truly appreciate your trust.',
+      image: '/farm-produce/tomato/tomato3.jpg', // replace with your real asset
+      imageAlt: 'Freshly harvested tomatoes',
+    },
+  },
+  {
     id: 'sweet-potato',
     name: 'Sweet Potato',
     totalInvestors: 29,
@@ -178,32 +204,6 @@ export const crops: CropInvestment[] = [
       imageAlt: 'Sweet potato vines growing in rows on the farm',
     },
   },
-  {
-    id: 'pepper',
-    name: 'Pepper',
-    totalInvestors: 314,
-    investorsPaid: 3,
-    stageProgress: { subscription: 100, cultivation: 100, harvest: 30, sale: 60 },
-    phase: {
-      thankYou:
-        'Thank you for investing in pepper with Agrolocale. Your full revenue has been remitted — we truly appreciate your trust.',
-      image: '/farm-produce/pepper/pepper.jpg',
-      imageAlt: 'Freshly harvested pepper',
-    },
-  },
-  {
-    id: 'tomato',
-    name: 'Tomato',
-    totalInvestors: 237,
-    investorsPaid: 39,
-    stageProgress: { subscription: 100, cultivation: 100, harvest: 60, sale: 75 },
-    phase: {
-      thankYou:
-        'Thank you for investing in tomatoes with Agrolocale. Your full revenue has been remitted — we truly appreciate your trust.',
-      image: '/farm-produce/tomato/tomato3.jpg', // replace with your real asset
-      imageAlt: 'Freshly harvested tomatoes',
-    },
-  },
 ]
 
-export const lastUpdated = '2026-11-01T14:37:00+01:00'
+export const lastUpdated = '2026-12-09T09:30:00+01:00'
